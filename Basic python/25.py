@@ -1,0 +1,11 @@
+#  حل مشروع المحفظه بطريقتين 
+# step 1
+import random
+print("Welcome to whose nwallet? \nYou will give me a list of names, and I will pick a person to pay")
+names_string = input("If you're ready , enter the names separated by a comma : ")
+names = names_string.split(", ")
+length = len(names) -1
+random_number = random.randint(0,length)
+random_person = names[random_number]
+print("Please ask ' ", random_person ,"to take his wallet out. Dinner is on him ")
+# step 2

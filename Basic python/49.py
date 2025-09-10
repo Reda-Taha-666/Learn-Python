@@ -1,0 +1,10 @@
+#         مشروع تخمين كلمه السر 
+import random
+secret_number = random.randint(0,10)
+guess = int(input("Guess a number between 1 and 10 : "))
+while guess != secret_number:
+   if guess < secret_number:
+      guess = int(input("Too low..!, Guess again : "))
+   else:
+      guess = int(input("Too high, Guess again : "))
+print("Congratulations! You guess the number!")
